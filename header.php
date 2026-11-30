@@ -104,9 +104,9 @@
                 
                 <!-- IJARI Dropdown -->
                 <div class="relative group dropdown py-4 -my-4">
-                    <button class="hover:text-emerald-600 flex items-center gap-1.5 transition-colors nav-link">
+                    <a href="ijari-about.php" class="hover:text-emerald-600 flex items-center gap-1.5 transition-colors nav-link">
                         Journal <i class="fas fa-chevron-down text-[10px] opacity-70 mt-1"></i>
-                    </button>
+                    </a>
                     <div class="absolute left-0 top-full w-72 bg-white rounded-2xl shadow-2xl border border-slate-100 py-3 dropdown-menu z-50">
                         <a href="ijari-about.php" class="flex items-center gap-3 px-5 py-2 hover:bg-[#f7f9f4] hover:text-emerald-600 transition-colors text-sm">
                             <i class="fas fa-info-circle text-slate-400 w-4"></i> About Journal
@@ -147,12 +147,15 @@
 
                 <!-- e-Magazine Dropdown -->
                 <div class="relative group dropdown py-4 -my-4">
-                    <button class="hover:text-emerald-600 flex items-center gap-1.5 transition-colors nav-link">
+                    <a href="emagazine-about.php" class="hover:text-emerald-600 flex items-center gap-1.5 transition-colors nav-link">
                         Farm Science Today <i class="fas fa-chevron-down text-[10px] opacity-70 mt-1"></i>
-                    </button>
+                    </a>
                     <div class="absolute left-0 top-full w-64 bg-white rounded-2xl shadow-2xl border border-slate-100 py-3 dropdown-menu z-50">
                         <a href="emagazine-about.php" class="flex items-center gap-3 px-5 py-2.5 hover:bg-[#f7f9f4] hover:text-emerald-600 transition-colors">
                             <i class="fas fa-info-circle text-slate-400 w-4"></i> About Magazine
+                        </a>
+                        <a href="emagazine-editorial-board.php" class="flex items-center gap-3 px-5 py-2.5 hover:bg-[#f7f9f4] hover:text-emerald-600 transition-colors">
+                            <i class="fas fa-users text-slate-400 w-4"></i> Editorial Board
                         </a>
                         <a href="emagazine-guidelines.php" class="flex items-center gap-3 px-5 py-2.5 hover:bg-[#f7f9f4] hover:text-emerald-600 transition-colors">
                             <i class="fas fa-list-ul text-slate-400 w-4"></i> Submission Guidelines
@@ -225,6 +228,7 @@
                         </button>
                         <div id="submenu-magazine" class="hidden pl-3 pb-2 pt-1 space-y-2 text-sm font-medium text-slate-600">
                             <a href="emagazine-about.php" class="block hover:text-emerald-600 py-1 transition-colors">About Magazine</a>
+                            <a href="emagazine-editorial-board.php" class="block hover:text-emerald-600 py-1 transition-colors">Editorial Board</a>
                             <a href="emagazine-guidelines.php" class="block hover:text-emerald-600 py-1 transition-colors">Submission Guidelines</a>
                             <a href="emagazine-archives.php" class="block hover:text-emerald-600 py-1 transition-colors">Archives</a>
                         </div>

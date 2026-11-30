@@ -66,10 +66,21 @@ include "header.php";
           <div class="absolute inset-0 z-0 pointer-events-none">
               <img src="assets/light_banner_v2.png" alt="Submit Article" class="w-full h-full object-cover object-center opacity-40 ">
               <div class="absolute inset-0 bg-white/70"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-emerald-50 via-transparent to-transparent"></div>
           </div>
           
           <div class="container mx-auto px-6 relative z-10">
+              <nav class="flex justify-center mb-6 text-sm font-semibold text-emerald-600" aria-label="Breadcrumb">
+                  <ol class="inline-flex items-center space-x-2">
+                      <li><a href="index.php" class="hover:text-emerald-900 transition-colors flex items-center gap-1.5"><i class="fas fa-home text-xs"></i> Home</a></li>
+                      <li><span class="mx-1 text-slate-500">/</span></li>
+                      <li><a href="emagazine-about.php" class="hover:text-emerald-900 transition-colors">Farm Science Today</a></li>
+                      <li><span class="mx-1 text-slate-500">/</span></li>
+                      <li aria-current="page" class="text-emerald-950 font-semibold">Submit Article</li>
+                  </ol>
+              </nav>
               <h1 class="text-4xl md:text-5xl font-bold mb-4 font-['Outfit'] tracking-tight text-emerald-900">Submit Article</h1>
+              <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto font-light leading-relaxed">Submit your manuscript online for Farm Science Today.</p>
           </div>
       </div>
       
@@ -85,9 +96,15 @@ include "header.php";
                   </div>
               <?php endif; ?>
               
-              <div class="mb-8 border border-slate-200 p-4">
-                  <p class="text-slate-800 text-[15px] leading-relaxed">
-                      <strong>Please read the guidelines before submitting.</strong> If your article is rejected for any reason (according to the author's guidelines), you will be informed. If you do not receive any email, your article will be published in the next upcoming issue according to your submission."
+              <div class="mb-8 bg-emerald-50 border border-emerald-200 rounded-2xl p-6 text-emerald-950">
+                  <h3 class="font-bold text-base text-emerald-900 mb-2 font-['Outfit'] flex items-center gap-2">
+                      <i class="fas fa-info-circle text-emerald-600"></i> Submission Information & Review Timeline
+                  </h3>
+                  <p class="text-[15px] leading-relaxed text-emerald-900/90 mb-3">
+                      Articles are submitted online through this portal. Submitted articles are reviewed by subject-matter experts, and accepted articles are published within <strong>7 business days</strong> after completion of publication formalities and payment of nominal processing fee (₹200).
+                  </p>
+                  <p class="text-xs text-emerald-800/80 leading-relaxed">
+                      Please read the <a href="emagazine-guidelines.php" class="underline font-semibold hover:text-emerald-950">Author Guidelines</a> carefully before submitting. If your article requires revisions or is rejected based on guideline criteria, you will be promptly informed.
                   </p>
               </div>
 

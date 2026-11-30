@@ -13,11 +13,13 @@
                 <ol class="inline-flex items-center space-x-2">
                     <li><a href="index.php" class="hover:text-emerald-900 transition-colors flex items-center gap-1.5"><i class="fas fa-home text-xs"></i> Home</a></li>
                     <li><span class="mx-1 text-slate-500">/</span></li>
-                    <li aria-current="page" class="text-emerald-950 font-semibold">e-Magazine > Guidelines</li>
+                    <li><a href="emagazine-about.php" class="hover:text-emerald-900 transition-colors">Farm Science Today</a></li>
+                    <li><span class="mx-1 text-slate-500">/</span></li>
+                    <li aria-current="page" class="text-emerald-950 font-semibold">Author Guidelines</li>
                 </ol>
             </nav>
-            <h1 class="text-4xl md:text-5xl font-bold mb-4 font-['Outfit'] tracking-tight text-emerald-900">Submission Guidelines</h1>
-            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto font-light leading-relaxed">Formatting requirements for Farm Science Today articles.</p>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 font-['Outfit'] tracking-tight text-emerald-900">Author Guidelines</h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto font-light leading-relaxed">Formatting and submission requirements for Farm Science Today articles.</p>
         </div>
     </div>
     
@@ -70,6 +72,21 @@
 
                 <h3 class="font-['Outfit'] text-2xl font-bold text-slate-900 mt-10">Author Declaration</h3>
                 <p>All authors are required to confirm their individual contribution to the article and accept joint responsibility for the content, including any disputes that may arise from authorship or intellectual property claims.</p>
+
+                <div class="not-prose mt-12 pt-8 border-t border-slate-100 flex flex-wrap gap-4 items-center justify-between">
+                    <div>
+                        <h4 class="font-bold text-slate-900 font-['Outfit']">Ready to submit your article?</h4>
+                        <p class="text-xs text-slate-500">Ensure your manuscript follows all author guidelines above.</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <a href="emagazine-editorial-board.php" class="px-5 py-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 text-sm font-semibold transition-colors">
+                            <i class="fas fa-users mr-1.5 text-slate-400"></i> Editorial Board
+                        </a>
+                        <a href="emagazine-submit.php" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-md transition-colors flex items-center gap-2">
+                            Submit Article <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
         

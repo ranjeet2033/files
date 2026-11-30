@@ -32,9 +32,10 @@
                 <h3 class="text-white font-semibold text-lg mb-6 font-['Outfit']">Quick Links</h3>
                 <ul class="space-y-3.5 text-[15px]">
                     <li><a href="ijari-about.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> About Journal</a></li>
-                    <li><a href="ijari-editorial-board.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Editorial Board</a></li>
+                    <li><a href="ijari-editorial-board.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Editorial Board (Journal)</a></li>
+                    <li><a href="emagazine-about.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Farm Science Today</a></li>
+                    <li><a href="emagazine-editorial-board.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Editorial Board (Magazine)</a></li>
                     <li><a href="ijari-instructions.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Instructions to Author</a></li>
-                    <li><a href="ijari-policies-ethics.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Publication Ethics</a></li>
                     <li><a href="ijari-submit.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Submit Paper</a></li>
                     <li><a href="contact.php" class="hover:text-emerald-400 transition-colors flex items-center gap-2 text-slate-400"><i class="fas fa-chevron-right text-[10px] text-emerald-500"></i> Contact Us</a></li>
                 </ul>

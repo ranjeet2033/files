@@ -47,9 +47,14 @@
                                 <p class="text-emerald-600 font-semibold text-sm mb-1">Editor-in-Chief</p>
                                 <p class="text-slate-600 text-sm leading-relaxed mb-1">Assistant Professor (Extension Education)</p>
                                 <p class="text-slate-600 text-sm leading-relaxed mb-3">Dr. Rajendra Prasad Central Agricultural University, Pusa, Samastipur</p>
-                                <div class="flex flex-wrap gap-4 text-xs font-semibold text-slate-500">
+                                <div class="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 mb-3">
                                     <a href="mailto:praveen22@rpcau.ac.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> praveen22@rpcau.ac.in</a>
                                     <a href="tel:+919416410306" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 9416410306</a>
+                                </div>
+                                <div>
+                                    <a href="https://rpcau.ac.in/profile-of-dr-praveen-kumar/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-100/80 hover:bg-emerald-200 px-3.5 py-1.5 rounded-full transition-colors">
+                                        <i class="fas fa-external-link-alt text-[10px]"></i> Institutional Profile
+                                    </a>
                                 </div>
                             </div>
                         </div>
@@ -59,47 +64,70 @@
                     <div>
                         <h2 class="text-2xl font-bold text-slate-800 mb-6 font-['Outfit'] border-b border-slate-100 pb-2">Executive Members</h2>
                         <div class="grid md:grid-cols-2 gap-6">
-                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                                <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Abhishek Raj</h3>
-                                <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
-                                <p class="text-slate-600 text-sm mb-1">Assistant Professor (Forest Products and Utilization)</p>
-                                <p class="text-slate-600 text-sm mb-3">Dr. Rajendra Prasad Central Agricultural University, Pusa, Samastipur</p>
-                                <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500">
-                                    <a href="mailto:abhishekraj20@rpcau.ac.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> abhishekraj20@rpcau.ac.in</a>
-                                    <a href="tel:+917004509239" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 7004509239</a>
+                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Abhishek Raj</h3>
+                                    <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
+                                    <p class="text-slate-600 text-sm mb-1">Assistant Professor (Forest Products and Utilization)</p>
+                                    <p class="text-slate-600 text-sm mb-3">Dr. Rajendra Prasad Central Agricultural University, Pusa, Samastipur</p>
+                                    <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500 mb-4">
+                                        <a href="mailto:abhishekraj20@rpcau.ac.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> abhishekraj20@rpcau.ac.in</a>
+                                        <a href="tel:+917004509239" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 7004509239</a>
+                                    </div>
+                                </div>
+                                <div class="pt-2 border-t border-slate-100">
+                                    <a href="https://rpcau.ac.in/profile-of-dr-abhishek-raj/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors">
+                                        <i class="fas fa-external-link-alt text-[10px]"></i> Institutional Profile
+                                    </a>
                                 </div>
                             </div>
 
-                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                                <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Rajan Kumar</h3>
-                                <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
-                                <p class="text-slate-600 text-sm mb-1">Associate Professor (Agronomy)</p>
-                                <p class="text-slate-600 text-sm mb-3">Dr. Rajendra Prasad Central Agricultural University, Pusa, Samastipur</p>
-                                <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500">
-                                    <a href="mailto:rajan.kumar@rpcau.ac.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> rajan.kumar@rpcau.ac.in</a>
-                                    <a href="tel:+919430800862" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 9430800862</a>
+                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Rajan Kumar</h3>
+                                    <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
+                                    <p class="text-slate-600 text-sm mb-1">Associate Professor (Agronomy)</p>
+                                    <p class="text-slate-600 text-sm mb-3">Dr. Rajendra Prasad Central Agricultural University, Pusa, Samastipur</p>
+                                    <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500 mb-4">
+                                        <a href="mailto:rajan.kumar@rpcau.ac.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> rajan.kumar@rpcau.ac.in</a>
+                                        <a href="tel:+919430800862" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 9430800862</a>
+                                    </div>
+                                </div>
+                                <div class="pt-2 border-t border-slate-100">
+                                    <a href="https://rpcau.ac.in/profile-of-dr-rajan-kumar/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors">
+                                        <i class="fas fa-external-link-alt text-[10px]"></i> Institutional Profile
+                                    </a>
                                 </div>
                             </div>
 
-                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                                <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Siddhant Padhi</h3>
-                                <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
-                                <p class="text-slate-600 text-sm mb-1">Scientist (Plant Genetic Resource)</p>
-                                <p class="text-slate-600 text-sm mb-3">National Bureau of Plant Genetic Resource, New Delhi</p>
-                                <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500">
-                                    <a href="mailto:siddhant.padhi-icar@nic.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> siddhant.padhi-icar@nic.in</a>
-                                    <a href="tel:+917009580244" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 7009580244</a>
+                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Siddhant Padhi</h3>
+                                    <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
+                                    <p class="text-slate-600 text-sm mb-1">Scientist (Plant Genetic Resource)</p>
+                                    <p class="text-slate-600 text-sm mb-3">National Bureau of Plant Genetic Resource, New Delhi</p>
+                                    <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500">
+                                        <a href="mailto:siddhant.padhi-icar@nic.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> siddhant.padhi-icar@nic.in</a>
+                                        <a href="tel:+917009580244" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 7009580244</a>
+                                    </div>
                                 </div>
                             </div>
 
-                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                                <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Abhilash Thapa</h3>
-                                <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
-                                <p class="text-slate-600 text-sm mb-1">Assistant Professor (Fisheries Economics)</p>
-                                <p class="text-slate-600 text-sm mb-3">Dr. RPCAU Pusa, Samastipur</p>
-                                <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500">
-                                    <a href="mailto:abhilashcof30@rpcau.ac.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> abhilashcof30@rpcau.ac.in</a>
-                                    <a href="tel:+918016643812" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 8016643812</a>
+                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Abhilash Thapa</h3>
+                                    <p class="text-emerald-600 font-semibold text-sm mb-2">Executive Member</p>
+                                    <p class="text-slate-600 text-sm mb-1">Assistant Professor (Fisheries Economics)</p>
+                                    <p class="text-slate-600 text-sm mb-3">Dr. RPCAU Pusa, Samastipur</p>
+                                    <div class="flex flex-col gap-1 text-xs font-semibold text-slate-500 mb-4">
+                                        <a href="mailto:abhilashcof30@rpcau.ac.in" class="hover:text-emerald-600 transition-colors"><i class="fas fa-envelope text-emerald-500 mr-1"></i> abhilashcof30@rpcau.ac.in</a>
+                                        <a href="tel:+918016643812" class="hover:text-emerald-600 transition-colors"><i class="fas fa-phone text-emerald-500 mr-1"></i> +91 8016643812</a>
+                                    </div>
+                                </div>
+                                <div class="pt-2 border-t border-slate-100">
+                                    <a href="https://rpcau.ac.in/profile-of-dr-abhilash-thapa/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors">
+                                        <i class="fas fa-external-link-alt text-[10px]"></i> Institutional Profile
+                                    </a>
                                 </div>
                             </div>
 
@@ -120,11 +148,18 @@
                     <div>
                         <h2 class="text-2xl font-bold text-slate-800 mb-6 font-['Outfit'] border-b border-slate-100 pb-2">Advisory Members</h2>
                         <div class="grid md:grid-cols-2 gap-6">
-                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                                <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Hemant Kumar</h3>
-                                <p class="text-emerald-600 font-semibold text-sm mb-2">Advisory Member</p>
-                                <p class="text-slate-600 text-sm mb-1">Associate Professor (Forestry)</p>
-                                <p class="text-slate-600 text-sm">Dr. Rajendra Prasad Central Agricultural University, Pusa, Samastipur</p>
+                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Hemant Kumar</h3>
+                                    <p class="text-emerald-600 font-semibold text-sm mb-2">Advisory Member</p>
+                                    <p class="text-slate-600 text-sm mb-1">Associate Professor (Forestry)</p>
+                                    <p class="text-slate-600 text-sm mb-3">Dr. Rajendra Prasad Central Agricultural University, Pusa, Samastipur</p>
+                                </div>
+                                <div class="pt-2 border-t border-slate-100">
+                                    <a href="https://rpcau.ac.in/pt-deen-dayal-upadhyay-college-of-horticulture-and-forestry/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors">
+                                        <i class="fas fa-external-link-alt text-[10px]"></i> Institutional Profile
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -133,11 +168,32 @@
                     <div>
                         <h2 class="text-2xl font-bold text-slate-800 mb-6 font-['Outfit'] border-b border-slate-100 pb-2">Editorial Board Members</h2>
                         <div class="grid md:grid-cols-2 gap-6">
-                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
-                                <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Theja Anguli</h3>
-                                <p class="text-emerald-600 font-semibold text-sm mb-2">Member</p>
-                                <p class="text-slate-600 text-sm mb-1">Scientist (Horticulture)</p>
-                                <p class="text-slate-600 text-sm">ICAR-RC for NEHR, Umiam</p>
+                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Pradeepkumara N.</h3>
+                                    <p class="text-emerald-600 font-semibold text-sm mb-2">Member</p>
+                                    <p class="text-slate-600 text-sm mb-1">Scientist (Vegetable Science)</p>
+                                    <p class="text-slate-600 text-sm mb-3">ICAR-CITH Regional Station, Dirang</p>
+                                </div>
+                                <div class="pt-2 border-t border-slate-100">
+                                    <a href="https://icarcith.org.in/Home/FacultyByCategory?categoryId=10&categoryName=Scientific%20Staff" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors">
+                                        <i class="fas fa-external-link-alt text-[10px]"></i> Institutional Profile
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 mb-1 font-['Outfit']">Dr. Thejangulie Angami</h3>
+                                    <p class="text-emerald-600 font-semibold text-sm mb-2">Member</p>
+                                    <p class="text-slate-600 text-sm mb-1">Scientist (Fruit Science)</p>
+                                    <p class="text-slate-600 text-sm mb-3">ICAR-RC for NEH Region, Arunachal Pradesh Centre, Basar</p>
+                                </div>
+                                <div class="pt-2 border-t border-slate-100">
+                                    <a href="http://www.icarneh.ernet.in/Staff/Arunachal_Pradesh.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors">
+                                        <i class="fas fa-external-link-alt text-[10px]"></i> Institutional Profile
+                                    </a>
+                                </div>
                             </div>
 
                             <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
