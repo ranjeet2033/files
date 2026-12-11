@@ -27,21 +27,21 @@
                     <div class="lg:w-6/12 text-white text-left">
                         <div class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[11px] sm:text-xs font-semibold mb-6 sm:mb-8 backdrop-blur-md uppercase tracking-wider">
                             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                            Open Access Journal
+                            Monthly Open-Access e-Magazine
                         </div>
                         <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 leading-tight font-['Outfit'] tracking-tight text-white drop-shadow-md">
-                            Advancing Global<br>
-                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">Agricultural Research</span>
+                            Farm Science<br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">Today</span>
                         </h1>
                         <p class="text-sm sm:text-base lg:text-lg text-slate-600 mb-8 sm:mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light drop-shadow">
-                            Publishing high-quality, peer-reviewed research across agronomy, biotechnology, horticulture, and allied sciences for a sustainable future.
+                            Presenting scientific knowledge in a simple, accessible style for progressive farmers, students, researchers, and all those interested in Indian agriculture.
                         </p>
                         <div class="grid grid-cols-2 gap-3 max-w-sm mx-auto lg:flex lg:flex-row lg:justify-start lg:max-w-none">
-                            <a href="ijari-submit.php" class="bg-gradient-to-r from-emerald-500 to-teal-500 text-white hover:from-emerald-400 hover:to-teal-400 py-3 px-4 rounded-xl font-semibold transition-all shadow-[0_8px_20px_rgba(16,185,129,0.25)] flex items-center justify-center gap-1.5 text-xs sm:text-sm md:text-base">
-                                Submit Manuscript <i class="fas fa-arrow-right text-[10px]"></i>
+                            <a href="emagazine-submit.php" class="bg-gradient-to-r from-emerald-500 to-teal-500 text-white hover:from-emerald-400 hover:to-teal-400 py-3 px-4 rounded-xl font-semibold transition-all shadow-[0_8px_20px_rgba(16,185,129,0.25)] flex items-center justify-center gap-1.5 text-xs sm:text-sm md:text-base">
+                                Submit Article <i class="fas fa-arrow-right text-[10px]"></i>
                             </a>
-                            <a href="ijari-about.php" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white py-3 px-4 rounded-xl font-semibold transition-all flex items-center justify-center gap-1.5 text-xs sm:text-sm md:text-base">
-                                Discover More
+                            <a href="emagazine-about.php" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white py-3 px-4 rounded-xl font-semibold transition-all flex items-center justify-center gap-1.5 text-xs sm:text-sm md:text-base">
+                                About Magazine
                             </a>
                         </div>
                     </div>
@@ -49,17 +49,17 @@
                     <!-- Stats Card -->
                       <div class="lg:w-5/12 w-full max-w-md mx-auto hidden lg:block perspective-1000">
                           <div class="bg-white p-8 rounded-3xl border border-emerald-100/50 shadow-2xl text-slate-800 transform hover:rotate-y-2 transition-transform duration-500">
-                              <h3 class="text-2xl font-bold mb-6 pb-4 border-b border-slate-100 text-emerald-950 font-['Outfit']">Journal Metrics</h3>
+                              <h3 class="text-2xl font-bold mb-6 pb-4 border-b border-slate-100 text-emerald-950 font-['Outfit']">Magazine Metrics</h3>
                               <div class="grid grid-cols-2 gap-4">
                                   <div class="bg-emerald-50/40 rounded-2xl p-4 border border-emerald-100/50 hover:bg-emerald-50/70 transition-colors">
                                       <i class="fas fa-calendar-alt text-emerald-600 text-2xl mb-2"></i>
                                       <div class="text-xs text-slate-500 uppercase tracking-wider font-semibold mb-1">Frequency</div>
-                                      <div class="font-bold text-slate-800 text-base">Quarterly</div>
+                                      <div class="font-bold text-slate-800 text-base">Monthly</div>
                                   </div>
                                   <div class="bg-emerald-50/40 rounded-2xl p-4 border border-emerald-100/50 hover:bg-emerald-50/70 transition-colors">
                                       <i class="fas fa-user-check text-emerald-600 text-2xl mb-2"></i>
                                       <div class="text-xs text-slate-500 uppercase tracking-wider font-semibold mb-1">Review</div>
-                                      <div class="font-bold text-slate-800 text-base">Double-blind</div>
+                                      <div class="font-bold text-slate-800 text-base">Expert Panel</div>
                                   </div>
                                   <div class="bg-emerald-50/40 rounded-2xl p-4 border border-emerald-100/50 hover:bg-emerald-50/70 transition-colors">
                                       <i class="fas fa-unlock-alt text-emerald-600 text-2xl mb-2"></i>
@@ -68,8 +68,8 @@
                                   </div>
                                   <div class="bg-emerald-50/40 rounded-2xl p-4 border border-emerald-100/50 hover:bg-emerald-50/70 transition-colors">
                                       <i class="fas fa-bolt text-emerald-600 text-2xl mb-2"></i>
-                                      <div class="text-xs text-slate-500 uppercase tracking-wider font-semibold mb-1">Turnaround</div>
-                                      <div class="font-bold text-slate-800 text-base">Rapid</div>
+                                      <div class="text-xs text-slate-500 uppercase tracking-wider font-semibold mb-1">Publication</div>
+                                      <div class="font-bold text-slate-800 text-base">7 Business Days</div>
                                   </div>
                               </div>
                           </div>
@@ -191,54 +191,7 @@
     </div>
 </section>
 
-<!-- IJARI Highlight (Image 1/3 Style - Leaf Shapes & Diagonal) -->
-<section class="py-24 bg-white relative overflow-hidden">
-    <!-- Diagonal background block -->
-    <div class="absolute top-0 right-0 w-1/2 h-full bg-[#4A3B2C] transform origin-top-left -skew-x-12 hidden lg:block"></div>
-    
-    <div class="container mx-auto px-6 relative z-10">
-        <div class="flex flex-col lg:flex-row items-center gap-16">
-            <div class="lg:w-1/2">
-                <div class="relative w-full max-w-lg mx-auto">
-                    <!-- Leaf shaped image container -->
-                    <div class="bg-lime p-2 leaf-shape shadow-2xl">
-                        <img src="assets/ijari_flyer.png" alt="IJARI Journal" class="w-full h-auto leaf-shape">
-                    </div>
-                    <!-- Decorative element -->
-                    <div class="absolute -bottom-8 -right-8 w-32 h-32 bg-forest leaf-shape-alt -z-10 hidden sm:block"></div>
-                </div>
-            </div>
-            
-            <div class="lg:w-1/2 text-left bg-white lg:bg-transparent p-8 lg:p-0 lg:pr-16 rounded-2xl lg:rounded-none shadow-xl lg:shadow-none">
-                <span class="text-lime lg:text-[#D4E157] font-bold tracking-widest uppercase text-sm mb-3 block font-['Oswald'] bg-forest lg:bg-transparent inline-block px-4 py-1 lg:p-0 rounded-full">Double-Blind Peer Review</span>
-                <h2 class="text-4xl md:text-5xl font-bold text-forest lg:text-white mb-6 font-['Oswald'] uppercase tracking-wider">IJARI Journal</h2>
-                <div class="w-16 h-2 bg-lime mb-8"></div>
-                <p class="text-slate-600 lg:text-white text-lg font-medium mb-8 font-sans leading-relaxed">
-                    The International Journal of Agricultural Research and Innovation is a premier platform dedicated to advancing scientific knowledge across all domains of agriculture.
-                </p>
-                <ul class="space-y-4 mb-10 font-sans font-bold text-slate-700 lg:text-white">
-                    <li class="flex items-center gap-4">
-                        <div class="w-10 h-10 leaf-shape bg-lime text-forest flex items-center justify-center shrink-0"><i class="fas fa-check"></i></div> 
-                        100% Open Access Publication
-                    </li>
-                    <li class="flex items-center gap-4">
-                        <div class="w-10 h-10 leaf-shape bg-white text-[#1B4332] flex items-center justify-center shrink-0"><i class="fas fa-search"></i></div> 
-                        Rigorous Peer Review Process
-                    </li>
-                    <li class="flex items-center gap-4">
-                        <div class="w-10 h-10 leaf-shape bg-white text-[#1B4332] flex items-center justify-center shrink-0"><i class="fas fa-calendar-alt"></i></div> 
-                        Published Quarterly
-                    </li>
-                </ul>
-                <div class="flex flex-wrap gap-4 font-sans">
-                    <a href="ijari-submit.php" class="bg-lime text-forest py-4 px-8 leaf-shape font-bold hover:bg-white lg:hover:bg-[#1B4332] lg:hover:text-white transition-all text-sm uppercase tracking-widest shadow-md">
-                        Submit Manuscript
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+
 
 <!-- Farm Science Today Highlight (Image 2 Style - Wavy Circles) -->
 <section class="py-24 bg-[#1B4332] relative overflow-hidden">
@@ -329,10 +282,10 @@
         </svg>
     </div>
     <div class="container mx-auto px-6 relative z-10 pt-8">
-        <h2 class="text-5xl md:text-6xl font-bold text-white mb-6 font-['Oswald'] uppercase tracking-widest drop-shadow-lg">Call For Papers</h2>
-        <p class="text-xl text-white max-w-2xl mx-auto mb-10 font-medium">Submit your original research and review articles for our upcoming issue. Experience rapid peer-review and global visibility.</p>
-        <a href="ijari-submit.php" class="inline-flex items-center gap-3 bg-[#D4E157] text-[#1B4332] font-bold text-lg px-10 py-5 rounded-tl-3xl rounded-br-3xl hover:bg-white transition-all shadow-[0_8px_0_#9fb32c] hover:-translate-y-1 active:translate-y-2 active:shadow-none uppercase tracking-widest">
-            <i class="fas fa-file-upload text-xl"></i> Submit Manuscript Now
+        <h2 class="text-5xl md:text-6xl font-bold text-white mb-6 font-['Oswald'] uppercase tracking-widest drop-shadow-lg">Call For Articles</h2>
+        <p class="text-xl text-white max-w-2xl mx-auto mb-10 font-medium">Submit your popular science and research-based articles for our upcoming issue of Farm Science Today. Experience rapid review and publication within 7 business days.</p>
+        <a href="emagazine-submit.php" class="inline-flex items-center gap-3 bg-[#D4E157] text-[#1B4332] font-bold text-lg px-10 py-5 rounded-tl-3xl rounded-br-3xl hover:bg-white transition-all shadow-[0_8px_0_#9fb32c] hover:-translate-y-1 active:translate-y-2 active:shadow-none uppercase tracking-widest">
+            <i class="fas fa-file-upload text-xl"></i> Submit Article Now
         </a>
     </div>
 </section>
@@ -489,10 +442,10 @@
 
 
 
-<!-- Publication Covers Section (1 Row, 2 Columns) -->
+<!-- Magazine Cover Section -->
 <section class="py-20 bg-[#f7f9f4] border-t border-gray-200">
     <div class="container mx-auto px-6">
-        <div class="grid lg:grid-cols-2 gap-12 items-stretch">
+        <div class="max-w-3xl mx-auto">
             <!-- Magazine Cover Card -->
             <div class="bg-white shadow-[0_30px_60px_rgba(0,0,0,0.15)] relative overflow-hidden flex flex-col sm:flex-row h-[580px] border border-gray-100 rounded-3xl">
                 <!-- Left Content -->
@@ -501,7 +454,7 @@
                         <div class="w-10 h-10 bg-[#7CB342] rounded-tl-[1.2rem] rounded-br-[1.2rem] flex items-center justify-center text-white shrink-0 shadow-md">
                             <i class="fas fa-leaf text-xl"></i>
                         </div>
-                        <span class="text-xs sm:text-sm font-bold text-[#1B4332] tracking-wider whitespace-nowrap">ISSN: XXXX-XXXX</span>
+                        <span class="text-xs sm:text-sm font-bold text-[#1B4332] tracking-wider whitespace-nowrap">ISSN: (Online)</span>
                     </div>
                     
                     <div class="my-auto">
@@ -522,65 +475,13 @@
                             <div class="mt-1 shrink-0 bg-white w-7 h-7 rounded-full flex items-center justify-center text-[#6a9923] shadow-md">
                                 <i class="fas fa-check text-xs"></i>
                             </div>
-                            <li class="tracking-wide">Agriculture, Horticulture,<br>Forestry, Fisheries,<br>Biotech, Social Sciences,<br>Engineering</li>
+                            <li class="tracking-wide">Agriculture, Horticulture,<br>Agronomy, Plant Breeding,<br>Soil Science, Plant Pathology,<br>Entomology, Biotech & Forestry</li>
                         </ul>
                     </div>
                     
                     <div class="mt-auto flex flex-col gap-1 relative z-30">
                         <span class="text-sm font-semibold opacity-80">More Info:</span>
-                        <a href="https://www.ijari.in" target="_blank" class="flex items-center gap-2 text-[13px] font-bold hover:text-[#D4E157] transition-colors"><i class="fas fa-globe text-xl opacity-75"></i> www.ijari.in</a>
-                    </div>
-                </div>
-                
-
-            </div>
-
-            <!-- Journal Cover Card -->
-            <div class="bg-white shadow-[0_30px_60px_rgba(0,0,0,0.15)] relative flex flex-col p-8 sm:p-10 h-[580px] border border-gray-100 rounded-3xl justify-between">
-                <!-- Header -->
-                <div class="flex justify-between items-center mb-6">
-                    <span class="text-xl font-bold text-gray-800">ISSN: XXXX-XXXX</span>
-                    <span class="text-xl font-bold text-gray-800">2026</span>
-                </div>
-                
-                <!-- Title -->
-                <div class="text-center my-auto px-4">
-                    <h2 class="text-xl sm:text-[1.75rem] font-extrabold text-[#556B2F] leading-[1.3] tracking-wide uppercase font-['Oswald']">
-                        International Journal of<br>Agricultural Research and Innovation
-                    </h2>
-                </div>
-                
-                <!-- Publisher -->
-                <div class="mb-6 pl-4 border-l-4 border-[#556B2F]">
-                    <span class="text-xs font-bold text-gray-500 tracking-widest uppercase">Published By: IJARI Research Foundation</span>
-                </div>
-                
-                <!-- Geometric Layout -->
-                <div class="relative w-full h-[330px] flex group mt-auto">
-                    <!-- Left Side Images (Diagonal Cuts) -->
-                    <div class="w-[55%] h-full flex flex-col gap-3 relative z-10">
-                        <div class="w-full h-1/2 overflow-hidden shadow-md" style="clip-path: polygon(0 0, 100% 0, 80% 100%, 0% 100%);">
-                            <img src="assets/pop_growth.png" class="w-full h-full object-cover transform scale-[1.15] group-hover:scale-110 transition-transform duration-700" alt="Agri">
-                        </div>
-                        <div class="w-full h-1/2 overflow-hidden shadow-md" style="clip-path: polygon(0 0, 80% 0, 100% 100%, 0% 100%);">
-                            <img src="assets/climate_change.png" class="w-full h-full object-cover transform scale-[1.15] group-hover:scale-110 transition-transform duration-700" alt="Agri 2">
-                        </div>
-                    </div>
-                    
-                    <!-- Right Side Green Blocks -->
-                    <div class="w-[55%] absolute right-0 top-0 h-full flex flex-col justify-between -z-0 pl-2">
-                        <div class="w-full h-[45%] bg-[#556B2F]" style="clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);"></div>
-                        <div class="w-full h-[52%] relative overflow-hidden" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);">
-                            <img src="assets/vertical_space_1783953653078.png" class="w-full h-full object-cover" alt="Agri 3">
-                            <div class="absolute inset-0 bg-green-900/40 mix-blend-multiply"></div>
-                            <div class="absolute inset-0 bg-[#556B2F] mix-blend-color"></div>
-                        </div>
-                    </div>
-                    
-                    <!-- Horizontal Green Bar Overlapping -->
-                    <div class="absolute top-[48%] -translate-y-1/2 w-full h-12 bg-[#4A3B2C] z-20 flex justify-between items-center px-6 text-white text-xs sm:text-sm font-bold tracking-widest shadow-xl border-y border-[#D4E157]/30">
-                        <a href="https://www.ijari.in" target="_blank" class="hover:text-[#D4E157] transition-colors">WWW.IJARI.IN</a>
-                        <a href="tel:+919729848196" class="hover:text-[#D4E157] transition-colors">+919729848196</a>
+                        <a href="emagazine-about.php" class="flex items-center gap-2 text-[13px] font-bold hover:text-[#D4E157] transition-colors"><i class="fas fa-globe text-xl opacity-75"></i> www.ijari.in/emagazine-about.php</a>
                     </div>
                 </div>
             </div>
@@ -595,7 +496,7 @@
                 <span class="text-[#556B2F] font-bold tracking-widest uppercase text-sm mb-3 block font-['Oswald']">Our Experts</span>
                 <h2 class="text-4xl md:text-5xl font-bold text-[#1B4332] font-['Oswald'] uppercase tracking-wide">Key Editorial Members</h2>
             </div>
-            <a href="ijari-editorial-board.php" class="hidden md:inline-flex items-center gap-2 text-[#1B4332] font-bold hover:text-[#556B2F] transition-colors border-b-2 border-[#D4E157] pb-1 uppercase tracking-wider">
+            <a href="emagazine-editorial-board.php" class="hidden md:inline-flex items-center gap-2 text-[#1B4332] font-bold hover:text-[#556B2F] transition-colors border-b-2 border-[#D4E157] pb-1 uppercase tracking-wider">
                 View Full Board <i class="fas fa-arrow-right"></i>
             </a>
         </div>

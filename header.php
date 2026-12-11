@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IJARI | International Journal of Agricultural Research and Innovation</title>
+    <title>Farm Science Today | Monthly Open-Access e-Magazine</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -87,14 +87,10 @@
     <header class="sticky top-0 z-50 glass-nav shadow-sm">
         <div class="h-1 bg-gradient-to-r from-emerald-400 via-teal-300 to-emerald-500 w-full"></div>
         <div class="container mx-auto px-6 py-3 flex justify-between items-center">
-            <a href="index.php" class="flex items-center gap-4 group">
-                <div class="relative w-14 h-14 rounded-xl overflow-hidden bg-white shadow-md border-2 border-emerald-400 flex items-center justify-center transition-transform group-hover:scale-105 group-hover:border-emerald-500">
-                    <img src="assets/Logo.png" alt="IJARI Logo" class="h-10 w-auto object-contain fallback-icon">
-                </div>
+            <a href="index.php" class="flex items-center gap-3 group">
                 <div>
-                    <h1 class="font-bold text-emerald-900 text-sm xl:text-base leading-tight uppercase hidden xl:block tracking-wide">International Journal of Agricultural<br>Research & Innovation</h1>
-                    <h1 class="font-bold text-emerald-900 text-xl hidden md:block xl:hidden tracking-wider">IJARI</h1>
-                    <h1 class="font-bold text-emerald-900 text-2xl md:hidden tracking-wider">IJARI</h1>
+                    <h1 class="font-bold text-emerald-900 text-xl sm:text-2xl leading-tight tracking-wide font-['Outfit']">Farm Science Today</h1>
+                    <p class="text-[11px] font-semibold text-emerald-600 uppercase tracking-widest hidden sm:block">Monthly Open-Access e-Magazine</p>
                 </div>
             </a>
             
@@ -177,8 +173,8 @@
                 <a href="contact.php" class="hover:text-emerald-600 nav-link transition-colors">Contact Us</a>
             </nav>
             
-            <a href="ijari-submit.php" class="hidden xl:inline-flex bg-emerald-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-emerald-700 transition-all shadow-[0_4px_14px_0_rgba(16,185,129,0.39)] hover:shadow-[0_6px_20px_rgba(16,185,129,0.23)] hover:-translate-y-0.5 items-center gap-2 nav-text">
-                Submit <i class="fas fa-arrow-right text-sm"></i>
+            <a href="emagazine-submit.php" class="hidden xl:inline-flex bg-emerald-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-emerald-700 transition-all shadow-[0_4px_14px_0_rgba(16,185,129,0.39)] hover:shadow-[0_6px_20px_rgba(16,185,129,0.23)] hover:-translate-y-0.5 items-center gap-2 nav-text">
+                Submit Article <i class="fas fa-arrow-right text-sm"></i>
             </a>
             
             <!-- Mobile Menu Button -->

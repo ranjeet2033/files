@@ -12,14 +12,11 @@
         
         <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 mb-16 relative z-10">
             <div class="md:col-span-4">
-                <a href="index.php" class="flex items-center gap-4 mb-6">
-                    <div class="bg-white p-2 rounded-xl border-2 border-emerald-400 shadow-md">
-                        <img src="assets/Logo.png" alt="IJARI Logo" class="h-10 w-auto">
-                    </div>
-                    <h2 class="font-bold text-white text-2xl tracking-wide font-['Outfit']">IJARI</h2>
+                <a href="index.php" class="inline-block mb-6">
+                    <h2 class="font-bold text-white text-2xl tracking-wide font-['Outfit']">Farm Science Today</h2>
                 </a>
                 <p class="text-[15px] text-slate-400 leading-relaxed mb-8 pr-4">
-                    Advancing scientific knowledge and fostering innovation across diverse fields of agriculture and allied sciences globally through rigorous, open-access publication.
+                    Presenting scientific knowledge in a simple, accessible style for progressive farmers, students, researchers, and all those interested in Indian agriculture.
                 </p>
                 <div class="flex gap-3">
                     <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center hover:bg-emerald-500 hover:border-emerald-500 hover:text-white transition-all shadow-sm text-slate-400"><i class="fab fa-twitter"></i></a>
@@ -61,7 +58,7 @@
         </div>
         
         <div class="container mx-auto px-6 border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
-            <p>&copy; 2026 International Journal of Agricultural Research and Innovation. All rights reserved.</p>
+            <p>&copy; 2026 Farm Science Today. All rights reserved.</p>
             <div class="mt-4 md:mt-0 space-x-6">
                 <a href="#" class="hover:text-slate-600 transition-colors">Privacy Policy</a>
                 <a href="#" class="hover:text-slate-600 transition-colors">Terms & Conditions</a>
